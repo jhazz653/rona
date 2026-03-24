@@ -1,0 +1,84 @@
+/* Base Styles - Desktop First */
+* {
+    margin: 15;
+    padding: 10;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Base styles (mobile) */
+.container {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 column */
+  gap: 10px;
+  padding: 10px;
+}
+
+.box {
+  background: #2196F3;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+/* Media Query 1: Tablets (min 769px) */
+@media screen and (min-width: 769px) {
+  .container {
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 15px;
+    padding: 15px;
+  }
+  .box {
+    padding: 2rem;
+  }
+}
+
+/* Media Query 2: Desktop (min 1025px) */
+@media screen and (max-width: 1025px) {
+  .container {
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columns */
+    gap: 20px;
+    padding: 20px;
+  }
+  .box {
+    padding: 3rem;
+    font-size: 1.1rem;
+  }
+}
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px; /* 3 columns */
+    grid-template-rows: auto auto 1fr auto; /* 4 rows */
+    gap: 15px;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+/* Assign Grid Positions */
+.site-header, .site-footer {
+    grid-column: 1 / -1; /* Span all columns */
+}
+.site-header { background: #2196F3; color: white; padding: 2rem; text-align: center; }
+.site-nav { background: #FF9800; padding: 1rem; text-align: center; }
+.site-nav a { color: white; text-decoration: none; }
+.site-content { background: #4CAF50; color: white; padding: 2rem; }
+.site-sidebar { background: #9C27B0; color: white; padding: 2rem; }
+.site-footer { background: #333; color: white; padding: 1rem; text-align: center; }
+
+/* Media Query 1: Tablets (max-width 1024px) */
+@media screen and (max-width: 1024px) {
+    .grid-wrapper {
+        grid-template-columns: 1fr 3fr; /* 2 columns */
+    }
+    .site-sidebar {
+        grid-column: 1 / -1; /* Span all columns */
+    }
+}
+
+/* Media Query 2: Mobile Phones (max-width 768px) */
+@media screen and (max-width: 768px) {
+    .grid-wrapper {
+        grid-template-columns: 1fr; /* 1 column */
+        gap: 10px;
+        padding: 10px;
+    }
+}

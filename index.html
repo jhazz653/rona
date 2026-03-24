@@ -1,0 +1,153 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BURGER CRAZE - Juiciest burger in Cebu</title>
+<link rel="stylesheet" href="styles.css">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Header & Navigation -->
+<header class="site-header">
+    <div class="container topbar">
+
+        <div class="header-content">
+            <h1 class="brand-title">BURGER CRAZE</h1>
+            <p class="brand-tagline">Bite Into Awesome</p>
+        </div>
+
+        <nav class="main-nav">
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+
+    </div>
+</header>
+
+<!-- Main Content -->
+<main>
+
+<!-- Home Section -->
+<section id="home" class="section home-section">
+    <div class="container grid-layout">
+
+        <div class="home-text">
+            <h2>Our Burgers Hit Different!</h2>
+            <p>Hand-pressed patties, fresh buns, and secret sauces you’ll crave again and again. Made daily with local Cebuano ingredients.</p>
+            <a href="#menu" class="cta-btn">View Menu</a>
+        </div>
+
+        <div class="home-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1470&q=80" alt="Signature Crazy Burger">
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section about-section">
+<div class="container">
+<h2 class="section-title">About Burger Craze</h2>
+
+<div class="about-grid">
+
+<div class="about-img">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1470&q=80" alt="Our Kitchen">
+</div>
+
+<div class="about-text">
+<h3>From a Small Stall to Cebu’s Favorite Spot</h3>
+
+<p>Founded in 2020 by Cebu local Mark Dela Cruz, Burger Craze started as a tiny stall outside Fuente Osmeña Circle.</p>
+
+<p>Today, we have 3 branches across Cebu City, but we still stick to our roots: no freezers, no shortcuts.</p>
+
+<div class="stats-grid">
+
+<div class="stat">
+<span class="number">3</span>
+<span class="label">Branches</span>
+</div>
+
+<div class="stat">
+<span class="number">50K+</span>
+<span class="label">Happy Eaters</span>
+</div>
+
+<div class="stat">
+<span class="number">7</span>
+<span class="label">Signature Sauces</span>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section contact-section">
+<div class="container">
+
+<h2 class="section-title">Hit Us Up!</h2>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h3>Find Us or Give Us a Shout</h3>
+
+<div class="info-item">
+<i class="fas fa-map-marker-alt"></i>
+<p><strong>Main Branch:</strong><br>246 Mango Ave, Cebu City</p>
+</div>
+
+<div class="info-item">
+<i class="fas fa-phone-alt"></i>
+<p><strong>Phone:</strong><br>(032) 456-7890</p>
+</div>
+
+<div class="info-item">
+<i class="fas fa-envelope"></i>
+<p><strong>Email:</strong><br>hello@burgercraze.com</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+<div class="container">
+<p>&copy; 2026 Burger Craze. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const mobileBtn = document.querySelector('.mobile-menu-btn');
+const navUl = document.querySelector('.nav-menu');
+
+mobileBtn.addEventListener('click', () => {
+    navUl.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>
